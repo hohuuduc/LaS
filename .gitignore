@@ -1,0 +1,15 @@
+/.local/
+/target/
+/dist/
+/desktop/node_modules/
+
+# Local recordings, credentials and diagnostics
+/sample/
+/data/
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+Thumbs.db
+.DS_Store

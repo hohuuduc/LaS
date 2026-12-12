@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LaS</title>
+  <link rel="icon" type="image/png" href="/las-logo.png">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/vendor/markdown-it.umd.min.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Đến nội dung</a>
+  <header id="toolbar" class="toolbar frame" aria-label="Điều khiển"></header>
+  <div id="message" class="message frame" role="status" hidden></div>
+  <main id="main" class="frame" tabindex="-1"></main>
+  <audio id="audio" preload="metadata"></audio>
+  <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+  <dialog id="rename" aria-labelledby="rename-heading">
+    <form id="rename-form" novalidate>
+      <h2 id="rename-heading">Đổi tên người nói</h2>
+      <label for="speaker-name"><span id="rename-label">Tên hiển thị</span> <span id="rename-id" class="speaker-id"></span></label>
+      <input id="speaker-name" required maxlength="80" autocomplete="off">
+      <p id="rename-error" role="alert" hidden></p>
+      <div class="dialog-actions">
+        <button type="button" id="cancel-name">Hủy</button>
+        <button type="submit" class="primary" id="save-name">Lưu tên</button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="delete-recording-dialog" aria-labelledby="delete-recording-heading" aria-describedby="delete-recording-description">
+    <form id="delete-recording-form">
+      <h2 id="delete-recording-heading"></h2>
+      <p id="delete-recording-description"></p>
+      <p id="delete-recording-error" role="alert" hidden></p>
+      <div class="dialog-actions">
+        <button type="button" id="cancel-delete-recording" autofocus></button>
+        <button type="submit" id="confirm-delete-recording"></button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
